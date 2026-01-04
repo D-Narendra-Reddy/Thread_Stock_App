@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thread Stocker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <header>
+    <h1>🧵 Thread Stock</h1>
+    <p id="summary"></p>
+  </header>
+
+  <!-- Add / Update -->
+  <section class="card">
+    <label>Thread Number</label>
+    <input id="threadNo" placeholder="Eg: 92, 130L">
+
+    <label>Pieces</label>
+    <div class="qty">
+      <button id="minus">−</button>
+      <input id="pieces" type="number" value="0">
+      <button id="plus">+</button>
+    </div>
+
+    <button id="save" class="primary">Save</button>
+  </section>
+
+  <!-- Search -->
+  <section class="card">
+    <label>Search Thread</label>
+    <input id="search" placeholder="Type thread number">
+  </section>
+
+  <!-- Low button -->
+  <button id="lowBtn" class="low-btn">🔴 LOW STOCK</button>
+
+  <!-- Backup -->
+  <button id="backup" class="backup">📥 Backup to Excel</button>
+
+  <!-- List -->
+  <section id="list"></section>
+
+</div>
+
+<div id="toast">✅ Saved</div>
+
+<script src="script.js"></script>
+</body>
+</html>
